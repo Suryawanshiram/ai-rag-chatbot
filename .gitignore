@@ -1,0 +1,7 @@
+# Ignore environment files
+.env
+.env.*
+!.env.example   # (optional: keep a sample env file)
+
+# Ignore node_modules
+node_modules/
